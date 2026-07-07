@@ -1,6 +1,6 @@
 # fusion-soc
 
-Integration of the **VITRA-CGRA** accelerator into the **Cheshire** (CVA6) RISC-V SoC,
+Integration of the [**VITRA-CGRA**](https://github.com/MIONkb/VITRA-CGRA) accelerator into the **Cheshire** (CVA6) RISC-V SoC,
 targeting an eventual ASIC tape-out.
 
 This is a **wrapper repository**. Rather than forking Cheshire, it *depends on* Cheshire
