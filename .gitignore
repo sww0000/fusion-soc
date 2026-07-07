@@ -1,6 +1,7 @@
 .bender/
-Bender.lock
 *.log
+transcript
+compile_fusion.tcl
 work/
 sim_build/
 target/sim/build/

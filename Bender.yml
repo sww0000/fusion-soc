@@ -1,0 +1,18 @@
+# fusion-soc: wrapper integrating VITRA-CGRA into Cheshire
+# SPDX-License-Identifier: SHL-0.51
+
+package:
+  name: fusion_soc
+  authors:
+    - "Sisi Wang <sisiwang000@gmail.com>"
+
+dependencies:
+  cheshire:           { git: "https://github.com/pulp-platform/cheshire.git", rev: 55650af4adf63fa2f445c063983bb91e363b3ff1 }
+  axi:                { git: "https://github.com/pulp-platform/axi.git", version: 0.39.10 }
+  common_cells:       { git: "https://github.com/pulp-platform/common_cells.git", version: 1.38.0 }
+  register_interface: { git: "https://github.com/pulp-platform/register_interface.git", version: 0.4.7 }
+  apb:                { git: "https://github.com/pulp-platform/apb.git", version: 0.2.4 }
+
+  
+sources:
+  - hw/fusion_soc.sv
